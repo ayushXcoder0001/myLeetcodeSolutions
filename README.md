@@ -359,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/ayushXcoder0001/myLeetcodeSolutions/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/ayushXcoder0001/myLeetcodeSolutions/tree/master/0013-roman-to-integer) |
 | [0062-unique-paths](https://github.com/ayushpatel250107-commits/myLeetcodeSolutions/tree/master/0062-unique-paths) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ayushXcoder0001/myLeetcodeSolutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -499,4 +500,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/ayushXcoder0001/myLeetcodeSolutions/tree/master/1201-ugly-number-iii) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/ayushXcoder0001/myLeetcodeSolutions/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/ayushXcoder0001/myLeetcodeSolutions/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
