@@ -169,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/ayushXcoder0001/myLeetcodeSolutions/tree/master/0011-container-with-most-water) |
+| [0027-remove-element](https://github.com/ayushXcoder0001/myLeetcodeSolutions/tree/master/0027-remove-element) |
 | [0136-single-number](https://github.com/ayushpatel250107-commits/myLeetcodeSolutions/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/ayushpatel250107-commits/myLeetcodeSolutions/tree/master/0162-find-peak-element) |
 | [0198-house-robber](https://github.com/ayushpatel250107-commits/myLeetcodeSolutions/tree/master/0198-house-robber) |
@@ -344,6 +345,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/ayushXcoder0001/myLeetcodeSolutions/tree/master/0011-container-with-most-water) |
+| [0027-remove-element](https://github.com/ayushXcoder0001/myLeetcodeSolutions/tree/master/0027-remove-element) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ayushXcoder0001/myLeetcodeSolutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/ayushpatel250107-commits/myLeetcodeSolutions/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2462-total-cost-to-hire-k-workers](https://github.com/ayushpatel250107-commits/myLeetcodeSolutions/tree/master/2462-total-cost-to-hire-k-workers) |
