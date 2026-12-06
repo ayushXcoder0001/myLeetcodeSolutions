@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/ayushXcoder0001/myLeetcodeSolutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0162-find-peak-element](https://github.com/ayushpatel250107-commits/myLeetcodeSolutions/tree/master/0162-find-peak-element) |
 | [0374-guess-number-higher-or-lower](https://github.com/ayushpatel250107-commits/myLeetcodeSolutions/tree/master/0374-guess-number-higher-or-lower) |
 | [0450-delete-node-in-a-bst](https://github.com/ayushpatel250107-commits/myLeetcodeSolutions/tree/master/0450-delete-node-in-a-bst) |
@@ -169,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/ayushXcoder0001/myLeetcodeSolutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/ayushXcoder0001/myLeetcodeSolutions/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/ayushXcoder0001/myLeetcodeSolutions/tree/master/0027-remove-element) |
 | [0136-single-number](https://github.com/ayushpatel250107-commits/myLeetcodeSolutions/tree/master/0136-single-number) |
@@ -254,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/ayushXcoder0001/myLeetcodeSolutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ayushpatel250107-commits/myLeetcodeSolutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ayushpatel250107-commits/myLeetcodeSolutions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ayushXcoder0001/myLeetcodeSolutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
