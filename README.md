@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/ayushXcoder0001/myLeetcodeSolutions/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/ayushXcoder0001/myLeetcodeSolutions/tree/master/0006-zigzag-conversion) |
 | [0013-roman-to-integer](https://github.com/ayushXcoder0001/myLeetcodeSolutions/tree/master/0013-roman-to-integer) |
+| [0014-longest-common-prefix](https://github.com/ayushXcoder0001/myLeetcodeSolutions/tree/master/0014-longest-common-prefix) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/ayushpatel250107-commits/myLeetcodeSolutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/ayushpatel250107-commits/myLeetcodeSolutions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/ayushpatel250107-commits/myLeetcodeSolutions/tree/master/0022-generate-parentheses) |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/ayushXcoder0001/myLeetcodeSolutions/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/ayushXcoder0001/myLeetcodeSolutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/ayushXcoder0001/myLeetcodeSolutions/tree/master/0011-container-with-most-water) |
+| [0014-longest-common-prefix](https://github.com/ayushXcoder0001/myLeetcodeSolutions/tree/master/0014-longest-common-prefix) |
 | [0027-remove-element](https://github.com/ayushXcoder0001/myLeetcodeSolutions/tree/master/0027-remove-element) |
 | [0136-single-number](https://github.com/ayushpatel250107-commits/myLeetcodeSolutions/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/ayushpatel250107-commits/myLeetcodeSolutions/tree/master/0162-find-peak-element) |
@@ -427,6 +429,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Trie
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/ayushXcoder0001/myLeetcodeSolutions/tree/master/0014-longest-common-prefix) |
 | [0208-implement-trie-prefix-tree](https://github.com/ayushpatel250107-commits/myLeetcodeSolutions/tree/master/0208-implement-trie-prefix-tree) |
 | [1268-search-suggestions-system](https://github.com/ayushpatel250107-commits/myLeetcodeSolutions/tree/master/1268-search-suggestions-system) |
 ## Binary Indexed Tree
